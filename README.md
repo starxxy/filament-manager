@@ -123,3 +123,7 @@ docker rm filament-manager
 
 **License**: MIT
 **Author**: [Starxxy](https://github.com/starxxy)
+
+---
+
+> 更多原创软件与教程：[9号造物（maker9.cn）](https://maker9.cn/) · [留言联系](https://maker9.cn/contact)
